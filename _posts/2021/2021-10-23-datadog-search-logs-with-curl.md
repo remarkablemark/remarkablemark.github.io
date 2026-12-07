@@ -6,7 +6,7 @@ excerpt: How to search Datadog logs programmatically with cURL.
 categories: datadog logs curl
 ---
 
-This post goes over how to search [Datadog logs](https://docs.datadoghq.com/logs/guide/access-your-log-data-programmatically/) programmatically with [cURL](https://wikipedia.org/wiki/CURL).
+This post goes over how to search Datadog logs programmatically with [cURL](https://wikipedia.org/wiki/CURL).
 
 ## Prerequisites
 
@@ -60,7 +60,7 @@ Run the script:
 
 ### Search
 
-[Basic search](https://docs.datadoghq.com/logs/guide/access-your-log-data-programmatically/#basic-search) between 8PM - 10PM Eastern:
+Basic search between 8PM - 10PM Eastern:
 
 ```bash
 data='{
@@ -81,7 +81,7 @@ echo $response | jq .
 
 ### Time
 
-Query for 500 errors in the [past hour](https://docs.datadoghq.com/logs/guide/access-your-log-data-programmatically/#time-settings):
+Query for 500 errors in the past hour:
 
 ```bash
 curl -L -X POST "https://api.datadoghq.com/api/v2/logs/events/search" \
@@ -98,7 +98,7 @@ curl -L -X POST "https://api.datadoghq.com/api/v2/logs/events/search" \
 
 ### Limit
 
-Retrieve the maximum [log limit](https://docs.datadoghq.com/logs/guide/access-your-log-data-programmatically/#pagination) of 1000 with `page.limit`:
+Retrieve the maximum log limit of 1000 with `page.limit`:
 
 ```bash
 response=$(curl -L -X POST "https://api.datadoghq.com/api/v2/logs/events/search" \

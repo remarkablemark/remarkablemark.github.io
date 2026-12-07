@@ -6,7 +6,7 @@ excerpt: How to map Datadog event attribute to status using Log Status Remapper.
 categories: datadog
 ---
 
-If your [Datadog logs](https://app.datadoghq.com/logs) show the incorrect **Status**, then you should set up a [log status remapper](https://docs.datadoghq.com/logs/log_configuration/processors/?tab=ui#log-status-remapper).
+If your [Datadog logs](https://app.datadoghq.com/logs) show the incorrect **Status**, then you should set up a log status remapper.
 
 Go to [Logs](https://app.datadoghq.com/logs) > [Pipelines](https://app.datadoghq.com/logs/pipelines) > [Add a new pipeline](https://app.datadoghq.com/logs/pipelines/pipeline/add).
 
@@ -59,5 +59,3 @@ log_level_mapping
 ```
 
 Now your Datadog log statuses should be mapped correctly!
-
-For more information, see ["Remap Custom Severity Values to the Official Log Status"](https://docs.datadoghq.com/logs/guide/remap-custom-severity-to-official-log-status/).

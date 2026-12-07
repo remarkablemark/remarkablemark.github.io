@@ -160,7 +160,7 @@ We talk about Alberto's lessons and experience working in those teams and shares
 
 **MARK**: Yeah. Wow, so that’s really amazing and thanks so much for going through all of this and touching upon points in your book. I know we talked about your book a lot, but if people wanted to learn more about your book, where can they find that?
 
-**ALBERTO**: People can find my book where books are sold: [Amazon](https://www.amazon.com/Building-Managing-High-Performance-Distributed-Teams/dp/1484270541), [Apress](https://link.springer.com/book/10.1007/978-1-4842-7055-4), and it’s also available as [audiobook](https://www.amazon.com/Building-Managing-High-Performance-Distributed-Teams-dp-B09NP944VV/dp/B09NP944VV) or any format of your preference.
+**ALBERTO**: People can find my book where books are sold: [Amazon](https://crossingtheequator.com/#section-90-30), [Apress](https://link.springer.com/book/10.1007/978-1-4842-7055-4), and it’s also available as [audiobook](https://crossingtheequator.com/#section-90-30) or any format of your preference.
 
 [28:01]
 

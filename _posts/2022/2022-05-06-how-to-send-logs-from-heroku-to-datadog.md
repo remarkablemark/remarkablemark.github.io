@@ -21,7 +21,7 @@ Copy your [Datadog API key](https://app.datadoghq.com/organization-settings/api-
 67890abcedf01234567890abcdef0123
 ```
 
-Add an [HTTPS log drain](https://devcenter.heroku.com/articles/log-drains#https-drains) so [Heroku Logplex](https://devcenter.heroku.com/articles/logplex) sends a POST request to [Datadog](https://docs.datadoghq.com/api/latest/logs/#send-logs):
+Add an [HTTPS log drain](https://devcenter.heroku.com/articles/log-drains#https-drains) so [Heroku Logplex](https://devcenter.heroku.com/articles/logplex) sends a POST request to Datadog:
 
 ```sh
 heroku drains:add --app=<HEROKU_APP_NAME> 'https://http-intake.logs.datadoghq.com/api/v2/logs?dd-api-key=<DATADOG_API_KEY>&ddsource=heroku&env=production&service=<HEROKU_APP_NAME>&host=<HEROKU_APP_NAME>.herokuapp.com'
@@ -40,7 +40,3 @@ To see your log drain:
 ```sh
 heroku drains --app=<HEROKU_APP_NAME> # --json
 ```
-
-## Resources
-
-See Datadog's [Log Collection and Integrations](https://docs.datadoghq.com/logs/log_collection/?tab=host).
