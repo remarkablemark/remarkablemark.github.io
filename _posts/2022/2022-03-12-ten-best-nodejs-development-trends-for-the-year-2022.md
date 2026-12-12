@@ -35,7 +35,7 @@ The top ten Node.js trends for the year 2022 are:
 
 ## MEAN/MERN
 
-MEAN and MERN are stacks for building web applications. [MEAN](https://www.educative.io/edpresso/what-is-mean-stack) consists of MongoDB, Node.js, Angular, and Express. [MERN](https://www.educative.io/edpresso/what-is-mern-stack) consists of MongoDB, Express, React, Node.js. Both frameworks simplify web development because they eliminate the need for context switching because they use fullstack JavaScript. As a result, they’re used by companies like Netflix, Paypal, LinkedIn, etc.
+MEAN and MERN are stacks for building web applications. MEAN consists of MongoDB, Node.js, Angular, and Express. MERN consists of MongoDB, Express, React, Node.js. Both frameworks simplify web development because they eliminate the need for context switching because they use fullstack JavaScript. As a result, they’re used by companies like Netflix, Paypal, LinkedIn, etc.
 
 ## GraphQL
 

@@ -29,7 +29,7 @@ Error: ENOENT: no such file or directory, open 'try/catch.txt'
 
 ## Solution
 
-To write to a filename with a trailing slash, [replace](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/replace) the `/` with the [Unicode](https://www.educative.io/edpresso/how-to-insert-unicode-in-javascript) equivalent `\u2215`:
+To write to a filename with a trailing slash, [replace](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String/replace) the `/` with the Unicode equivalent `\u2215`:
 
 ```js
 const filename = 'try/catch.txt'.replace('/', '\u2215');
